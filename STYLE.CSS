@@ -1,0 +1,120 @@
+*{
+    background-color:#1D1D1D;
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    border-color: rgb(203, 24, 108);
+    border-width: 12px;
+   
+    
+}
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+header nav img{
+    height: 50px;
+    
+}
+ul{
+    display:flex;
+    gap: 30px;
+    list-style: none;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: rgb(186, 186, 211);
+
+}
+
+h1{
+    color: rgb(198, 132, 71);
+   
+     
+}
+h2{
+    color:white;
+  
+ 
+}
+
+.Parasec1{
+    color:gray;
+   
+}
+.Buttons{
+    
+    display:flex;
+    gap:20px;
+}
+.Buttons button{
+    color:white;
+    background-color: rgb(191, 47, 138);
+    width: 150px;
+    height: 40px;
+    border-radius: 50px;
+    
+}
+
+.Buttons button:hover {
+    color:rgb(162, 150, 222);
+}
+
+.headphone div img{
+    height: 500px;
+    width: 500px;
+    margin-right: 40px;
+}
+
+.section1{
+    display:flex;
+    align-items: center;
+}
+
+h3{
+    color:white;
+    margin-left: 20px;
+}
+
+.section2 div p{
+    color: gray;
+    margin-left: 20px;
+
+}
+
+tr{
+    width: 10px;
+    height:10px;
+    box;
+
+}
+
+.img1{
+    color: rgb(232, 232, 243);
+    align-items: center;
+    background-size: 20px;
+}
+
+.IMAGES button{
+background-color: rgb(200, 45, 164);
+border-radius: 15px;
+text-align: center;
+}
+
+table, th, td {
+    border: 2px solid white;
+    border-collapse: collapse;
+    
+}
+
+
+th, td {
+    padding: 15px;
+    
+}
+
+.section2{
+    display: flex;
+    align-items: center;
+}
